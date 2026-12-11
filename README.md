@@ -8,6 +8,7 @@ This repository contains notebooks and supporting files for the NDL3 Deep Learni
 | --- | --- | --- |
 | 1 | [Exercise 8](exercise_8/) | Keras fundamentals |
 | 2 | [Exercise 9](exercise_9/) | Fashion-MNIST classification and hyperparameter search |
+| 3 | [Exercise 10](exercise_10/) | CIFAR-10 CNNs, Grad-CAM, and Keras-MLX |
 
 ## Getting started
 
@@ -22,6 +23,14 @@ The first exercise covers activation functions, dropout, batch normalization, sk
 Open the [Fashion-MNIST exercise](exercise_9/mnist_fashion_fcnn_simple.ipynb). Keras downloads Fashion-MNIST on first run. The random search uses 20 trials with a budget of 20 epochs per trial.
 
 For TensorBoard, run the exercise with `exercise_9` as the working directory. Then run `uv run tensorboard --logdir exercise_9/logs --port 6006` from the repository root and open [localhost:6006](http://localhost:6006).
+
+## Lecture 3
+
+1. Open the [CNN introduction](exercise_10/cifar_10_cnn.ipynb) to train a CIFAR-10 classifier and explore convolution, pooling, augmentation, and transfer learning.
+2. Open the [Grad-CAM demo](exercise_10/gradcam_demo.ipynb) to visualize which image regions contributed to a model prediction.
+3. Optional. Open the [small CNN with Keras-MLX](exercise_10/cifar_10_cnn_mlx.ipynb) and follow its separate kernel setup.
+
+Use the project kernel and open both notebooks with the `exercise_10` folder as the working directory. Keras may download CIFAR-10 and pretrained weights on first run. For local TensorBoard, run `uv run tensorboard --logdir exercise_10/logs --port 6006` from the repository root.
 
 ## TensorBoard
 
